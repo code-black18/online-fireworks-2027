@@ -961,4 +961,5 @@ function toggleSound(){sound=!sound;if(sound){initAudio();resetSoundFade();if(mo
 $('sound').addEventListener('click',toggleSound);$('showSound').addEventListener('click',toggleSound);
 window.addEventListener('resize',queueViewport,{passive:true});updateViewport();startIdle();if(document.fonts){Promise.all([document.fonts.load('700 48px Caveat'),document.fonts.load('700 16px Nunito')]).then(()=>{if(mode==='entry')render(performance.now(),0);else if(formed&&mode==='show')makeLetters(!prefers)}).catch(()=>{})}
 })();
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a1d0900ed79946f28d2d7030899be9e1"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
